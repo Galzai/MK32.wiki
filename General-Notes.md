@@ -1,0 +1,17 @@
+### Making a Keyboard
+* For handwiring your keyboard you check out [cribbit's guide](https://geekhack.org/index.php?topic=87689.0).
+* For manufacturing PCB's you can check out the [ruiqimao's guide](https://github.com/ruiqimao/keyboard-pcb-guide). 
+Please note that the guide refers to Atmega32u4 based keyboard, make sure you properly understand the modifications required in order to use an ESP32.
+* [Reference for different ESP32 modules](http://esp32.net/#Hardware) - For basic mostly plug and play modules check out the "Development Boards/Modules" section (I personally have experience with the Wemos modules.
+* [Keyswitch comparison](https://mechanicalkeyboards.com/mechanical_switches.php)
+
+
+### General resources
+* [HID descriptors](https://eleccelerator.com/tutorial-about-usb-hid-report-descriptors/)
+* [The keyboard matrix](http://blog.komar.be/how-to-make-a-keyboard-the-matrix/)
+* [r/MechanicalKeyboards](https://www.reddit.com/r/MechanicalKeyboards/)
+
+### Notes
+* On Linux, if you are modifying the HID descriptor (After the device has already been paired)- after re-flashing if you are having problems receiving reports you can try to manually remove the keyboard from bluetooth devices:  
+`cd /var/lib/bluetooth`  
+`$ rm -rf 00:12:AA:EE:01` <- replace with your keyboards MAC adress.
