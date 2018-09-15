@@ -5,13 +5,13 @@ and fitting the battery percent to a [voltage-discharge rate graph](https://lear
 <img src="https://cdn-learn.adafruit.com/assets/assets/000/000/979/original/components_tenergydischarge.gif?1447976645" width="400" > 
 
 * This is currently implemented using an approximation between max and cutoff voltage values.  
-* it is important to note that for a better fit a table holding the voltage and corresponding battery percent would be better.
+* It is important to note that for a better fit a table holding the voltage and corresponding battery percent would be better.
 
 * This method of implementing battery monitoring is currently used with a 2C 3.7V LiPo Battery.  
 * The battery is connected via a [voltage divider](https://learn.sparkfun.com/tutorials/voltage-dividers) to an analog pin on the ESP32 where R1= 47[kOhm] and R2=22[kOhm].  
 <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Resistive_divider2.svg" width="150" > 
    
-* I have not tested he accuracy of this method.
+* I have not tested אhe accuracy of this method.
 
 ### Adding battery monitoring to your keyboard
 1. If you are using a 2C 3.7V LiPo Battery use a voltage divider as stated above to connect to an analog pin of your choice.
