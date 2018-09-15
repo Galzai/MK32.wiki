@@ -14,4 +14,4 @@ Please note that the guide refers to Atmega32u4 based keyboard, make sure you pr
 ### Notes
 * On Linux, if you are modifying the HID descriptor (After the device has already been paired)- after re-flashing if you are having problems receiving reports you can try to manually remove the keyboard from bluetooth devices:  
 `cd /var/lib/bluetooth`  
-`$ rm -rf 00:12:AA:EE:01` <- replace with your keyboards MAC adress.
+`$ rm -rf 00:12:AA:EE:01` <- replace with your keyboard's MAC adress.
