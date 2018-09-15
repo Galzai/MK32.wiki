@@ -50,6 +50,7 @@ In order to flash your controller
   3. Flash  
 `make flash ESPPORT= [/dev/tty/USB0]`<- Example serial port  
 
+**Note: You can use the serial monitor by entering `make monitor`.
 
 For more information regarding flashing and you can visit the [ESP-IDF programming guide](https://docs.espressif.com/projects/esp-idf/en/latest/get-started/index.html#build-and-flash)
 .
