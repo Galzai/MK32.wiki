@@ -41,10 +41,15 @@ Before flashing your controller, first set up [keyboard_config.h](https://github
    * `#define R_ENCODER`
 
 ### 4. Flashing your controller
-In order to flash your controller navigate to to your MK32-master folder:
+In order to flash your controller
+  1. First [check the which serial port your controller is connected to](https://docs.espressif.com/projects/esp-idf/en/latest/get-started/establish-serial-connection.html).
 
-`cd ~/esp/`  
-`make flash`
+  2. navigate to to your MK32-master folder:  
+`cd ~/esp/MK32-master`  
+
+  3. Flash  
+`make flash ESPPORT= [/dev/tty/USB0]`<- Example serial port  
+
 
 For more information regarding flashing and you can visit the [ESP-IDF programming guide](https://docs.espressif.com/projects/esp-idf/en/latest/get-started/index.html#build-and-flash)
 .
