@@ -4,7 +4,7 @@ MK32 is a BLE keyboard firmware for ESP32 Microcontrollers.
 ### General:
 * [Building and flashing](https://github.com/Galzai/MK32/wiki/Building-and-flashing)
 * [General Notes](https://github.com/Galzai/MK32/wiki/General-Notes)
-* Known Projects
+* [Known Projects](https://github.com/Galzai/MK32/wiki/Known-Projects)
 ### Features:
 * Split Keyboards
 * I2C/SPI displays
