@@ -7,7 +7,7 @@ After you have ESP-IDF set up, clone the MK32 repository to your esp folder:
 `git clone --recursive https://github.com/Galzai/MK32`
 
 ### 3. Before flashing your controller
-After cloning the repository, you can customize your keyboard (please refer to the different options in the Wiki's home page.  
+After cloning the repository, you can customize your keyboard (please refer to the different options in the Wiki's home page).  
 Before flashing your controller, first set up [keyboard_config.h](https://github.com/Galzai/MK32/blob/master/main/keyboard_config.h):
 
 **Note: For split keyboards [first read how to properly define them](https://github.com/Galzai/MK32/wiki/Split-Keyboards).
