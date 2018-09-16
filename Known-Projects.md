@@ -2,7 +2,7 @@
 <img src="https://i.imgur.com/K3atXzk.jpg" width="400" >   
 
   
-PCB Designed in order to test out different firmware features based on let;s split, includes:
+PCB Designed in order to test out different firmware features based on let's split, includes:
 * Access to all the header pins on the LOLIN32 lite module
 * Rotary Encoder
 * Pins for I2C PCB
