@@ -5,7 +5,7 @@
 PCB Designed in order to test out different firmware features based on let's split, includes:
 * Access to all the header pins on the LOLIN32 lite module
 * Rotary Encoder
-* Pins for I2C PCB
+* Pins for I2C oled
 * 2 TRRS Jacks (Connected to I2C)
 * Voltage Divider for battery measurements
 ### Links:
