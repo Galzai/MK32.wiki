@@ -11,7 +11,7 @@ and fitting the battery percent to a [voltage-discharge rate graph](https://lear
 * The battery is connected via a [voltage divider](https://learn.sparkfun.com/tutorials/voltage-dividers) to an analog pin on the ESP32 where R1= 47[kOhm] and R2=22[kOhm].  
 <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Resistive_divider2.svg" width="150" > 
    
-* I have not tested אhe accuracy of this method.
+* I have not tested the accuracy of this method.
 
 ### Adding battery monitoring to your keyboard
 1. If you are using a 2C 3.7V LiPo Battery use a voltage divider as stated above to connect to an analog pin of your choice.
