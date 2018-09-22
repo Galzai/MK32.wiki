@@ -53,7 +53,7 @@ Make sure the amount of layers set is identical to the amount set in `keyboard_c
 3. Add your macro to `uint16_t macros[MACROS_NUM][MACRO_LEN]` (macros are currently only enabled for 3 keys).
 
 **Adding encoder layouts**  
-1. To add encoder layouts modify `uint8_t encoder_map[LAYERS][4]` or `uint8_t encoder_map[LAYERS][4]` accordingly.  
+1. To add encoder layouts modify `uint8_t default_encoder_map[LAYERS][ENCODER_SIZE]` or `uint8_t default_SLAVE_encoder_map[LAYERS][ENCODER_SIZE]` accordingly.  
  each element should be set as: `{ENCODER_TYPE ,COUNTER_CLOCKWISE, CLOCKWISE,CLICK}`.
 2. First element in encoder array should be set to the type of keycode you would like to set:  
  `MEDIA_ENCODER`,`MOUSE_ENCODER`, or `KEY_ENCODER`.
