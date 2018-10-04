@@ -3,7 +3,7 @@
 1. Set the number of keypads on your board (currently maximum 2 pads) by setting `KEYPADS`.
 2. Define the size of your matrix by setting `MATRIX_ROWS` and `MATRIX_COLS`, Note that currently it is assumed the pads have equally sized matrices with size `MATRIX_ROWS`x`MATRIX_COLS` each .
 3. Set the direction of your diodes (`COL2ROW` or `ROW2COL`).
-
+4. If rotary encoders are used set `ENCODER_A_PIN`, `ENCODER_B_PIN` and `ENCODER_S_PIN`.
 ### Editing [matrix.c](https://github.com/Galzai/MK32/blob/master/main/matrix.c)
 Set the pins you would like to use on each row and column by modifying `MATRIX_ROWS_PINS[]` and `MATRIX_COLS_PINS[]`, it is assumed that the matrix pins for each pad are identical.
 
