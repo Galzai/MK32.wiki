@@ -21,8 +21,9 @@ Set the pins you would like to use on each row and column by modifying `MATRIX_R
 **Note: It's important to keep the order of arrays and enums consistent for proper functionality.  
 Make sure the amount of layers set is identical to the amount set in `keyboard_config.h`
 1.  Add the keymaps by name to `enum custom_keycodes`.
-2.  Add the name of the keymaps to `char default_layout_names[LAYERS][MAX_LAYOUT_NAME_LENGTH]`.
-3.  Create a keymap matrix with the correct size, for example:
+2.  Add the the layout as `LAYOUTNAME_H` by order to the `layer_holds`  enum,and set the first layout name equal to `LAYER_HOLD_BASE_VAL`, you can then use `LAYOUTNAME_H` as a keycode for layer change on hold key hold.
+3.  Add the name of the keymaps to `char default_layout_names[LAYERS][MAX_LAYOUT_NAME_LENGTH]`.
+4.  Create a keymap matrix with the correct size, for example:
 
 `	 uint16_t _QWERTY[MATRIX_ROWS][KEYMAP_COLS]={`
 
