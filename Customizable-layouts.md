@@ -10,7 +10,7 @@ Set the pins you would like to use on each row and column by modifying `MATRIX_R
 **It is important to note that:**
  * You set the correct number of pins for rows/columns as defined in keyboard_config.h
  * GPIO6-11 are usually used for SPI flash
- * GPIO34-39 can only be set as input mode and do not have software pullup or pulldown functions.
+ * GPIO34-39 can only be set as input mode and do not have software pullup or pulldown functions, as of now they should  not be used for the keyboard matrix itself.
  * GPIOS 0,2,4,12-15,25-27,32-39 Can be used as RTC GPIOS as well (please read about power management in ReadMe)
 
 ### Editing [keymap.c](https://github.com/Galzai/MK32/blob/master/main/keymap.c)
