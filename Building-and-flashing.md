@@ -17,7 +17,7 @@ Before flashing your controller, first set up [keyboard_config.h](https://github
    * `#define MASTER`  
    *  If your keyboard uses an encoder uncomment `#define R_ENCODER`
 
- * Mmake sure to comment:  
+ * Make sure to comment:  
    * `#define SPLIT_MASTER`
    * `#define SLAVE` 
    * `#define R_ENCODER_SLAVE`.
