@@ -12,7 +12,7 @@ Before flashing your controller, first set up [keyboard_config.h](https://github
 
 **Note: For split keyboards [first read how to properly define them](https://github.com/Galzai/MK32/wiki/Split-Keyboards).
 
-**For non split keyboards**:
+**For non split keyboards with ESPNOW**:
  * Make sure to uncomment:
    * `#define MASTER`  
    *  If your keyboard uses an encoder uncomment `#define R_ENCODER`
