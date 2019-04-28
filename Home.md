@@ -16,8 +16,6 @@ MK32 is a BLE keyboard firmware for ESP32 Microcontrollers.
 * [Power Management](https://github.com/Galzai/MK32/wiki/Power-Management)
 
 ### To-do:
-* Plugin support.
-* Proper debouncing (Temporerly using delays).
 * More than 2 pads (currently supports 2 pads).
 * Connection switching.
 * Modify keymap via webserver.
