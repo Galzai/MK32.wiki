@@ -18,3 +18,4 @@ after that do:
 `cd /var/lib/bluetooth`  
 `$ rm -rf 00:12:AA:EE:01` <- replace with your keyboard's MAC address.
 * If you are using an lolin32 lite clone from aliexpress, check if your board [fails to terminate battery charging](https://www.youtube.com/watch?v=a9f9vHjQSfQ).
+* If have updated your esp-idf, make sure to `make clean` before flashing your board.
