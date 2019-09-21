@@ -32,4 +32,4 @@ usage:
 void start_plugin_task(func_t plugin, int wifi_enable, int block_ble_report);
 ```
 Notes:
-* If your plugin required WiFi, you can set the default SSID and Passord in `plugins.h`, a plugin to add an AP configuration to flash will be added soon.
+* If your plugin required WiFi, you can set the default SSID and Password in `plugins.h`, a plugin to add an AP configuration to flash will be added soon.
