@@ -4,10 +4,11 @@
 2. Define the size of your matrix by setting `MATRIX_ROWS` and `MATRIX_COLS`, Note that currently it is assumed the pads have equally sized matrices with size `MATRIX_ROWS`x`MATRIX_COLS` each .
 3. Set the direction of your diodes (`COL2ROW` or `ROW2COL`).
 4. If rotary encoders are used set `ENCODER_A_PIN`, `ENCODER_B_PIN` and `ENCODER_S_PIN`.
+5. For NKRO support uncomment `NKRO`. note that NKRO does not mostly work properly on Android and iOS,  
+ due to mtu size. with NKRO disabled MK32 supports 18KRO.   
 ### Editing [matrix.c](https://github.com/Galzai/MK32/blob/master/main/matrix.c)
 Set the pins you would like to use on each row and column by modifying `MATRIX_ROWS_PINS[]` and `MATRIX_COLS_PINS[]`, it is assumed that the matrix pins for each pad are identical.
-5. For NKRO support uncomment `NKRO` not that NKRO does not mostly work properly on Android and iOs,
-with NKRO disabled MK32 supports 18KRO.
+
 
 **It is important to note that:**
  * You set the correct number of pins for rows/columns as defined in keyboard_config.h
